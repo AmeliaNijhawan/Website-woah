@@ -3,4 +3,12 @@ body {
     font-family:'Courier New', Courier, monospace;
     background: teal;
     color: lightyellow;
+     <img src="IMG_2534.jpeg" alt="Description" width="100"/>
 }
+.variationlogos{
+    width: 300px;
+    display:block;
+    margin:auto;
+    width:50%;
+}
+    
