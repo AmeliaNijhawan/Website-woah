@@ -11,4 +11,8 @@ body {
     margin:auto;
     width:50%;
 }
-    
+ .image-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
