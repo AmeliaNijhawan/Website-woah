@@ -8,7 +8,6 @@ body {
     width: 300px;
     display:block;
     margin:auto;
-    width:50%;
 }
  .image-column {
     display: flex;
